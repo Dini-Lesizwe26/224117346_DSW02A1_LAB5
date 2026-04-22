@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1>Mr. Surname Blender</h1> 
+        <div> 
+        <span>Surname:</span> 
+        <input id="surname" type="text" size="20" /> 
+        </div> 
+        <div> 
+        <span>Font:</span> 
+        <select id="font"> 
+        <option>Arial</option> 
+        <option>Comic Sans MS</option> 
+        <option>Times New Roman</option> 
+        </select> 
+        </div> 
+        <div> 
+        <span>Position:</span> 
+        <input id="sequential" surname="pos" type="radio" value="seq" checked="checked" 
+        />Sequential 
+        <input id="random" surname="pos" type="radio" value="rand" /> Random 
+        <input id="reverse" surname="pos" type="radio" value="rev" /> Reverse 
+        </div> <div> 
+        <button id="blendBtn">Blend Now</button>
+
+        <div id="output" style="position:relative; width:400px; height:150px; border:1px solid black;"></div>
+
+        <select id="color">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        </select>
+
+        <input id="fontsize" type="number" placeholder="font size" value="16">
+
+        <button id="applyStyle">Apply Style</button>
+
+        <input type="range" id="spacing" min="0" max="10">
+        <input type="range" id="sizeSlider" min="10" max="50">
+        </body>
+</html>

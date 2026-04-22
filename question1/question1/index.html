@@ -1,0 +1,37 @@
+<html lang="en"> 
+<head> 
+<script type="text/javascript" src="cars.js"></script> 
+<!-- <link href="cars.css" rel="stylesheet" type="text/css" />  -->
+</head> 
+<body>
+    <h1>Vintage Cars </h1> 
+    <p>Guess which car belongs to which make? </p> 
+    <div id="car-info"> 
+        <h2>
+            <span id="car-name"></span> 
+            (<span id="car-type"> </span>)
+        </h2> 
+        <img class="hidden" id="car-img" src="" alt="super cute car" /> 
+    </div> 
+    <div id="guess-ui"> 
+        Make: 
+        <select name="make-list"id="make-list">
+        <!-- <option value="">Beetle</option>
+        <option value="">Golf Mk1</option>
+        <option value="">E30</option>
+        <option value="">E-class w123</option>
+        <option value="">Quattro</option>
+        <option value="">Mustang 1967</option>
+        <option value="">Corolla KE70</option>
+        <option value="">Supra MK4</option>
+        <option value="">RS6 Avant</option> -->
+    </select> 
+        <button class="disabled" id="guess-btn">Guess! </button> 
+    </div> 
+    <div> 
+    <p>Correct guesses: <span id="correct">0</span></p> 
+    <p>Total guesses: <span id="total">0</span></p> 
+    </div> 
+    <script src="cars.js"></script>
+</body> 
+</html> 
